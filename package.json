@@ -1,0 +1,27 @@
+{
+  "name": "kodeboom-arduino",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Kodeboom Arduino: learn Arduino by breaking it. Friendly errors, levels, a final project. Real Arduino compiler + AVR emulator, nothing to install.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && vite build -c vite.worker.config.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run --no-file-parallelism",
+    "check": "tsc -p tsconfig.json --noEmit && vitest run --no-file-parallelism && bun run build"
+  },
+  "dependencies": {
+    "@fontsource/bungee": "^5.3.1",
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "@fontsource/space-grotesk": "^5.3.1",
+    "avr8js": "0.21.1"
+  },
+  "devDependencies": {
+    "@types/node": "22",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.0",
+    "vitest": "^4.0.16"
+  }
+}
